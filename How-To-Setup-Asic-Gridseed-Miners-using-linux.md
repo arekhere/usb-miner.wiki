@@ -67,7 +67,7 @@ Build cpuminer from git:
 
 Link the build directory for convenience:
 
-`ln -s ~/usb-miner/software/cpuminer /home/miner/cpuminer`
+`ln -s ~/usb-miner/software/cpuminer ~/cpuminer`
 
 
 ***
