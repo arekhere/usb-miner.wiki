@@ -72,19 +72,17 @@ Link the build directory for convenience:
 
 ***
 
-*** For ubuntu 13.10 ***
+*** For Ubuntu 13.10 + ***
+
+If you get: 
+
+`./minerd: error while loading shared libraries: libjansson.so.4: cannot open shared object file: No such file or directory`
+
 Install the correct automake version so cgminer builds
-Code:
 
 `wget http://ftp.osuosl.org/pub/ubuntu/pool/main/a/automake1.11/automake1.11_1.11.6-2_all.deb`
 
 `sudo dpkg -i automake1.11_1.11.6-2_all.deb`
-
-Link the Jansson Libraries to fix:
-Quote from: BrandonMcPherson on March 03, 2014, 10:49:13 PM
-Code:
-
-./minerd: error while loading shared libraries: libjansson.so.4: cannot open shared object file: No such file or directory
 
 `sudo ln -s /usr/local/lib/libjansson.* /usr/lib/`
 
