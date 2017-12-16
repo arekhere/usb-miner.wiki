@@ -1,11 +1,9 @@
 Install Pre-Requisites:
 
 
-`sudo -s`
+`sudo apt-get update`
 
-`apt-get update`
-
-`apt-get -y install build-essential libtool libcurl4-openssl-dev libncurses5-dev libudev-dev autoconf automake tmux git`
+`sudo apt-get -y install build-essential libtool libcurl4-openssl-dev libncurses5-dev libudev-dev autoconf automake tmux git`
 
 ***
 
@@ -23,7 +21,7 @@ Install curl package:
 
 `make `
 
-`make install `
+`sudo make install `
 
 `cd`
 
@@ -43,7 +41,7 @@ Install jansso package:
 
 `make`
 
-`make install`
+`sudo make install`
 
 `cd`
 
