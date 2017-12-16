@@ -5,7 +5,7 @@ Install Pre-Requisites:
 
 `apt-get update`
 
-`apt-get install build-essential libtool libcurl4-openssl-dev libncurses5-dev libudev-dev autoconf automake tmux git`
+`apt-get -y install build-essential libtool libcurl4-openssl-dev libncurses5-dev libudev-dev autoconf automake tmux git`
 
 ***
 
