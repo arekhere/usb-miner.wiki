@@ -61,48 +61,15 @@ Build cpuminer from git:
 
 `make`
 
-`cd`
-
-Link the build directory for convenience:
-
-`ln -s ~/usb-miner/software/cpuminer ~/cpuminer`
-
+`sudo make install`
 
 ***
-
-*** For Ubuntu 13.10 + ***
 
 If you get: 
 
 `./minerd: error while loading shared libraries: libjansson.so.4: cannot open shared object file: No such file or directory`
 
-Install the correct automake version so cgminer builds
-
-`wget http://ftp.osuosl.org/pub/ubuntu/pool/main/a/automake1.11/automake1.11_1.11.6-2_all.deb`
-
-`sudo dpkg -i automake1.11_1.11.6-2_all.deb`
-
 `sudo ln -s /usr/local/lib/libjansson.* /usr/lib/`
-
-***
-
-
-Build cgminer:
-
-`cd ~/usb-miner/software/cgminer`
-
-`./autogen.sh`
-
-`CFLAGS="-O2 -Wall -march=native" ./configure --enable-gridseed`
-
-`make`
-
-`cd`
-
-Link the build directory for convenience:
-
-`ln -s ~/usb-miner/software/cgminer ~/cgminer`
-
 
 ***
 
