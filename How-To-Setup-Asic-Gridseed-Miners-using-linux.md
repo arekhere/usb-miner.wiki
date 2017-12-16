@@ -11,11 +11,11 @@ Install curl package:
 
 `cd`
 
-`wget http://curl.haxx.se/download/curl-7.34.0.tar.bz2`
+`git clone https://github.com/arekhere/curl.git`
 
-`tar -xvf curl-7.34.0.tar.bz2`
+`cd curl`
 
-`cd curl-7.34.0/`
+`./buildconf`
 
 `./configure`
 
@@ -31,11 +31,11 @@ Install jansso package:
 
 `cd`
 
-`wget http://www.digip.org/jansson/releases/jansson-2.5.tar.bz2`
+`git clone https://github.com/arekhere/jansson.git`
 
-`tar -xvf jansson-2.5.tar.bz2`
+`cd jansson`
 
-`cd jansson-2.5/`
+`autoreconf -i`
 
 `./configure`
 
